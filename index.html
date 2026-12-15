@@ -1,269 +1,86 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Supermercado El Tropezón · Villa Urquiza desde 1902</title>
-<meta name="description" content="Supermercado de barrio en Bucarelli 2150, Villa Urquiza, desde 1902. Fiambrería, panadería propia, verdulería, carnicería. Tortas y pan dulce por encargo. Delivery por WhatsApp 11 7363-8071.">
-<meta property="og:title" content="Supermercado El Tropezón · Villa Urquiza desde 1902">
-<meta property="og:description" content="Tu súper de Villa Urquiza, de toda la vida. Promos todos los días, tortas por encargo y delivery por WhatsApp.">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="es_AR">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23b51f2a'/><text x='50' y='72' font-size='64' text-anchor='middle' fill='%23f4c430' font-family='Georgia,serif' font-weight='bold'>T</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Work+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;--red:#b51f2a;--redd:#8e1520;--yel:#f4c430;--bg:light-dark(#ffffff,#1b1112);--ink:light-dark(#241617,#f6ecea);--soft:light-dark(#fbf3f1,#2a1a1b);--line:light-dark(#ecd9d6,#4a2c2e)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 "Work Sans",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Alfa Slab One",Georgia,serif;font-weight:400;line-height:1.05;margin:0 0 .4em}
-h2{font-size:clamp(30px,5vw,46px)}
-a{color:inherit}
-.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
-.btn{display:inline-flex;align-items:center;gap:.5em;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px}
-.btn:focus-visible,a:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
-section{padding:clamp(48px,8vw,88px) 0}
-html{scroll-padding-top:72px;scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="El Tropezón, tu supermercado de barrio.">
+  <title>El Tropezón</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Ir al inicio">El Tropezón</a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav id="menu" class="nav" aria-label="Navegación principal">
+      <a href="#nosotros">Nosotros</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
 
-<style>
-nav{background:var(--red);color:#fff;position:sticky;top:0;z-index:5}
-nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px;flex-wrap:wrap}
-nav .logo{font-family:"Alfa Slab One",serif;font-size:22px;text-decoration:none;margin-right:auto}
-nav .links{display:flex;gap:4px 18px;flex-wrap:wrap;font-weight:500}
-nav .links a{text-decoration:none;padding:8px 0}
-nav .links a:hover{text-decoration:underline}
-@media(max-width:760px){nav .links{display:none}}
-nav .btn{background:var(--yel);color:#241617;min-height:42px;padding:0 18px}
-</style>
-<nav><div class="wrap">
-<a class="logo" href="#inicio">El Tropezón</a>
-<div class="links"><a href="#secciones">Secciones</a><a href="#promos">Promos</a><a href="#encargos">Encargos</a><a href="#delivery">Delivery</a><a href="#donde">Dónde estamos</a></div>
-<a class="btn" href="https://wa.me/5491173638071" target="_blank" rel="noopener">Pedí por WhatsApp</a>
-</div></nav>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-content">
+        <p class="eyebrow">Supermercado de barrio</p>
+        <h1>Lo necesario, cerca de casa.</h1>
+        <p class="hero-text">Atención cercana, productos frescos y todo lo que necesitás para tu día.</p>
+        <a class="button" href="#contacto">Encontranos</a>
+      </div>
+    </section>
 
-<style>
-.hero{background:var(--red);color:#fff;padding:clamp(28px,5vw,56px) 0 0;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:end}
-.hero h1{font-size:clamp(40px,6.4vw,72px);margin-bottom:.3em}
-.hero .since{display:inline-block;background:var(--yel);color:#241617;font-weight:700;padding:6px 14px;border-radius:6px;margin-bottom:18px}
-.hero p{font-size:clamp(17px,2vw,20px);max-width:32em;margin:0 0 26px}
-.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;padding-bottom:clamp(32px,5vw,64px)}
-.hero .b1{background:#fff;color:var(--red)}
-.hero .b2{border:2px solid #fff;color:#fff}
-.hero svg{width:100%;height:auto;display:block}
-@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .ctas{padding-bottom:8px}}
-</style>
-<header class="hero" id="inicio"><div class="wrap">
-<div>
-<span class="since">Desde 1902 en el barrio</span>
-<h1>Tu súper de Villa Urquiza, de toda la vida</h1>
-<p>Fiambrería, panadería propia, verdulería, carnicería y todo lo de todos los días. Elegimos la calidad y te atendemos como a un vecino, porque lo sos.</p>
-<div class="ctas">
-<a class="btn b1" href="https://wa.me/5491173638071" target="_blank" rel="noopener">Hacé tu pedido</a>
-<a class="btn b2" href="#donde">Cómo llegar</a>
-</div>
-</div>
-<svg viewBox="0 0 560 420" role="img" aria-label="Ilustración de la fachada del Supermercado El Tropezón con toldo a rayas y vidriera">
-<rect x="20" y="40" width="520" height="380" fill="#f6ecea"/>
-<rect x="20" y="40" width="520" height="70" fill="#241617"/>
-<text x="280" y="88" text-anchor="middle" font-family="Alfa Slab One,Georgia,serif" font-size="34" fill="#f4c430">EL TROPEZÓN</text>
-<g>
-<path d="M20 110h520l-14 58H34z" fill="#fff"/>
-<path d="M20 110h52l-4 58H34zM124 110h52l-4 58h-44zM228 110h52l-2 58h-48zM332 110h52l2 58h-48zM436 110h52l6 58h-44z" fill="#b51f2a"/>
-<path d="M34 168q17 14 34 0q17 14 34 0q17 14 34 0q17 14 34 0q17 14 34 0q17 14 34 0q17 14 34 0q17 14 34 0q17 14 34 0q17 14 34 0q17 14 34 0q17 14 34 0q17 14 34 0q17 14 34 0z" fill="#b51f2a"/>
-</g>
-<rect x="44" y="196" width="300" height="190" fill="#9fc6d6"/>
-<rect x="44" y="196" width="300" height="190" fill="none" stroke="#241617" stroke-width="6"/>
-<rect x="56" y="300" width="276" height="8" fill="#7a4b2a"/>
-<rect x="56" y="370" width="276" height="8" fill="#7a4b2a"/>
-<g>
-<circle cx="80" cy="288" r="13" fill="#e8492f"/><circle cx="104" cy="290" r="11" fill="#e8492f"/><circle cx="92" cy="276" r="11" fill="#d93a22"/>
-<ellipse cx="146" cy="285" rx="20" ry="15" fill="#f4c430"/><path d="M140 271q6-8 12 0" stroke="#3d7a2e" stroke-width="4" fill="none"/>
-<path d="M186 300c-4-26 8-40 22-40s26 14 22 40z" fill="#c98a4b"/><path d="M196 272l24 8M194 284l28 6" stroke="#8a5528" stroke-width="3"/>
-<rect x="246" y="262" width="22" height="38" rx="4" fill="#fff"/><rect x="246" y="272" width="22" height="12" fill="#2d6fb5"/>
-<rect x="274" y="262" width="22" height="38" rx="4" fill="#fff"/><rect x="274" y="272" width="22" height="12" fill="#2d6fb5"/>
-<ellipse cx="316" cy="290" rx="12" ry="10" fill="#7ba63a"/><ellipse cx="316" cy="282" rx="9" ry="8" fill="#93bd48"/>
-<path d="M70 370c0-24 16-34 40-34s40 10 40 34z" fill="#a85a2e"/><path d="M84 350l52 0" stroke="#e2a86b" stroke-width="3"/>
-<rect x="166" y="334" width="60" height="36" rx="6" fill="#e9b4a8"/><path d="M172 352h48" stroke="#c97d70" stroke-width="3"/>
-<circle cx="258" cy="352" r="18" fill="#f2d16b"/><circle cx="258" cy="352" r="18" fill="none" stroke="#d6a93a" stroke-width="3"/>
-<rect x="288" y="330" width="36" height="40" rx="4" fill="#5a3a26"/><rect x="292" y="320" width="28" height="12" rx="2" fill="#b51f2a"/>
-</g>
-<rect x="60" y="208" width="120" height="44" rx="4" fill="#f4c430" transform="rotate(-4 120 230)"/>
-<text x="120" y="236" text-anchor="middle" font-family="Alfa Slab One,Georgia,serif" font-size="17" fill="#241617" transform="rotate(-4 120 230)">¡OFERTAS!</text>
-<rect x="370" y="196" width="140" height="224" fill="#241617"/>
-<rect x="382" y="208" width="116" height="200" fill="#5b8aa0"/>
-<rect x="382" y="208" width="116" height="200" fill="none" stroke="#8e1520" stroke-width="4"/>
-<rect x="402" y="236" width="76" height="30" rx="3" fill="#fff"/>
-<text x="440" y="256" text-anchor="middle" font-family="Work Sans,sans-serif" font-weight="700" font-size="14" fill="#b51f2a">ABIERTO</text>
-<circle cx="488" cy="318" r="6" fill="#f4c430"/>
-<rect x="0" y="412" width="560" height="8" fill="#8e1520"/>
-</svg>
-</div></header>
+    <section class="section" id="nosotros">
+      <div class="section-heading">
+        <p class="eyebrow">Nuestra propuesta</p>
+        <h2>Comodidad y confianza</h2>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span>01</span>
+          <h3>Productos frescos</h3>
+          <p>Una selección cuidada para la despensa y la mesa de todos los días.</p>
+        </article>
+        <article class="card">
+          <span>02</span>
+          <h3>Atención cercana</h3>
+          <p>Te conocemos y te ayudamos a encontrar justo lo que necesitás.</p>
+        </article>
+        <article class="card">
+          <span>03</span>
+          <h3>Todo en un lugar</h3>
+          <p>Soluciones simples para compras rápidas y completas.</p>
+        </article>
+      </div>
+    </section>
 
-<style>
-.secs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px;margin-top:26px}
-.sec{background:var(--soft);border-radius:14px;padding:22px 20px;border:1px solid var(--line)}
-.sec h3{font-size:22px;color:var(--red)}
-:root[data-theme=dark] .sec h3{color:#ff8a8f}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .sec h3{color:#ff8a8f}}
-.sec p{margin:0}
-.lead{font-size:18px;max-width:44em;margin:0}
-</style>
-<section id="secciones"><div class="wrap">
-<h2>Todo en un solo lugar</h2>
-<p class="lead">Somos un supermercado completo, con mostrador de verdad: pedí cómo lo querés cortado y te asesoramos.</p>
-<div class="secs" id="secs"></div>
-</div></section>
+    <section class="section accent" id="servicios">
+      <div class="section-heading">
+        <p class="eyebrow">Servicios</p>
+        <h2>Te hacemos las compras más fáciles</h2>
+      </div>
+      <div class="service-list">
+        <p><strong>Almacén</strong><span>Despensa y bebidas</span></p>
+        <p><strong>Frescos</strong><span>Verduras, frutas y lácteos</span></p>
+        <p><strong>Pedidos</strong><span>Consulta disponibilidad por WhatsApp</span></p>
+      </div>
+    </section>
 
-<style>
-.promos{background:var(--yel);color:#241617}
-.days{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:26px}
-.day{background:#fff;border-radius:14px;padding:24px;border:3px solid #241617}
-.day .when{font-weight:700;text-transform:none;font-size:15px;color:var(--red)}
-.day .big{font-family:"Alfa Slab One",serif;font-size:clamp(30px,4vw,40px);line-height:1;margin:8px 0}
-.day p{margin:0}
-.promos small{display:block;margin-top:18px;font-size:14px}
-</style>
-<section class="promos" id="promos"><div class="wrap">
-<h2>Promos de la semana</h2>
-<p class="lead">Aprovechá los descuentos de cada día pagando en el local.</p>
-<div class="days">
-<div class="day"><div class="when">Todos los días</div><div class="big">Banco Ciudad</div><p>Promo pagando con la app del Banco Ciudad.</p></div>
-<div class="day"><div class="when">Martes</div><div class="big">Banco Francés</div><p>Promo exclusiva de los martes con BBVA Francés.</p></div>
-<div class="day"><div class="when">Jueves</div><div class="big">20% off</div><p>Pagando con QR de Mercado Pago.</p></div>
-</div>
-<small>Consultá topes y condiciones de cada banco en caja.</small>
-</div></section>
+    <section class="section contact" id="contacto">
+      <div>
+        <p class="eyebrow">Contacto</p>
+        <h2>Visitanos o escribinos</h2>
+      </div>
+      <div class="contact-details">
+        <p><strong>Dirección</strong><br>Completá la dirección del negocio</p>
+        <p><strong>Horario</strong><br>Completá los horarios de atención</p>
+        <a class="button" href="https://wa.me/" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </section>
+  </main>
 
-<style>
-.enc .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
-@media(max-width:820px){.enc .wrap{grid-template-columns:minmax(0,1fr)}}
-.cake{border-top:2px solid var(--line);padding:18px 0}
-.cake h3{font-size:22px;margin-bottom:.2em}
-.cake p{margin:0}
-.note{background:var(--red);color:#fff;border-radius:14px;padding:24px;margin-top:10px}
-.note h3{font-size:24px}
-.note p{margin:0 0 16px}
-.note .btn{background:#fff;color:var(--red)}
-</style>
-<section class="enc" id="encargos"><div class="wrap">
-<div>
-<h2>Hecho en nuestra panadería</h2>
-<p class="lead">Tortas por encargo y el pan dulce casero de las fiestas, hechos acá mismo.</p>
-<div class="note">
-<h3>Encargá con un día de anticipación</h3>
-<p>Mandanos un WhatsApp con la torta que querés y para qué día, y la tenemos lista para retirar.</p>
-<a class="btn" href="https://wa.me/5491173638071?text=Hola!%20Quiero%20encargar%20una%20torta" target="_blank" rel="noopener">Encargar por WhatsApp</a>
-</div>
-</div>
-<div>
-<div class="cake"><h3>Torta brownie</h3><p>Bizcochuelo brownie, crema de chocolate y chantilly.</p></div>
-<div class="cake"><h3>Torta de vainilla</h3><p>Vainilla con dulce de leche y crema, cubierta de chocolate y crema.</p></div>
-<div class="cake"><h3>Pan dulce casero</h3><p>Con mucha fruta, como tiene que ser. Lo vendemos por porción, así lo probás antes de llevarte más.</p></div>
-</div>
-</div></section>
-
-<style>
-.del{background:var(--soft)}
-.del .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
-@media(max-width:820px){.del .wrap{grid-template-columns:minmax(0,1fr)}}
-.steps{list-style:none;padding:0;margin:0;display:grid;gap:12px}
-.steps li{display:flex;gap:14px;align-items:flex-start;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:16px}
-.steps b{flex:none;width:34px;height:34px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-family:"Alfa Slab One",serif;font-weight:400}
-.phone{font-family:"Alfa Slab One",serif;font-size:clamp(28px,4vw,38px);color:var(--red);margin:6px 0 16px}
-:root[data-theme=dark] .phone{color:#ff8a8f}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .phone{color:#ff8a8f}}
-.wa{background:#1f9d55;color:#fff}
-</style>
-<section class="del" id="delivery"><div class="wrap">
-<div>
-<h2>Te lo llevamos a tu casa</h2>
-<ol class="steps">
-<li><b>1</b><span>Mirá el catálogo en nuestros estados de WhatsApp o en Instagram.</span></li>
-<li><b>2</b><span>Mandanos tu pedido por WhatsApp o llamanos por teléfono.</span></li>
-<li><b>3</b><span>Te lo preparamos y te lo llevamos. Pedí con tiempo: cerca del cierre se nos complica.</span></li>
-</ol>
-</div>
-<div>
-<p style="margin:0">WhatsApp y teléfono</p>
-<div class="phone">11 7363-8071</div>
-<a class="btn wa" href="https://wa.me/5491173638071" target="_blank" rel="noopener">Escribinos por WhatsApp</a>
-</div>
-</div></section>
-
-<style>
-.where .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
-@media(max-width:820px){.where .wrap{grid-template-columns:minmax(0,1fr)}}
-.hours{width:100%;border-collapse:collapse;font-size:17px}
-.hours td{padding:12px 0;border-bottom:1px solid var(--line)}
-.hours td:last-child{text-align:right;font-weight:700}
-.hours tr.closed td:last-child{color:var(--red)}
-.addr{font-family:"Alfa Slab One",serif;font-size:clamp(26px,3.6vw,34px);margin:0 0 4px}
-.where .btn{background:var(--red);color:#fff;margin-top:18px}
-#today{margin-top:14px;font-weight:700}
-</style>
-<section class="where" id="donde"><div class="wrap">
-<div>
-<h2>Dónde estamos</h2>
-<p class="addr">Bucarelli 2150</p>
-<p style="margin:0">Villa Urquiza, Ciudad de Buenos Aires</p>
-<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Bucarelli+2150+Villa+Urquiza+Buenos+Aires" target="_blank" rel="noopener">Abrir en Google Maps</a>
-</div>
-<div>
-<h3 style="font-size:26px">Horarios</h3>
-<table class="hours">
-<tr><td>Lunes a sábado</td><td>8 a 14 h · 16 a 20:30 h</td></tr>
-<tr class="closed"><td>Domingo</td><td>Cerrado</td></tr>
-</table>
-<p id="today"></p>
-</div>
-</div></section>
-
-<style>
-footer{background:#241617;color:#f6ecea;padding:40px 0}
-footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between}
-footer .logo{font-family:"Alfa Slab One",serif;font-size:26px;color:var(--yel)}
-footer p{margin:0}
-footer a{text-decoration:underline}
-</style>
-<footer><div class="wrap">
-<div><div class="logo">El Tropezón</div><p>Supermercado de barrio desde 1902</p></div>
-<p>Instagram: <a href="https://www.instagram.com/eltropezonsuper/" target="_blank" rel="noopener">@eltropezonsuper</a><br>WhatsApp: 11 7363-8071</p>
-</div></footer>
-
-<style>
-.wa-float{position:fixed;right:18px;bottom:18px;z-index:10;display:flex;align-items:center;gap:10px;background:#25d366;color:#fff;text-decoration:none;font-weight:700;padding:12px 18px 12px 14px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.28)}
-.wa-float svg{width:30px;height:30px;flex:none}
-.wa-float:hover{background:#1ebe5a}
-@media(max-width:520px){.wa-float span{display:none}.wa-float{padding:14px}}
-</style>
-<a class="wa-float" href="https://wa.me/5491173638071?text=Hola!%20Vengo%20de%20la%20p%C3%A1gina%20web" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp">
-<svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.3 1.1 1.2-4.2-.3-.4c-1-1.7-1.6-3.6-1.6-5.5C5.3 9.8 10.1 5.1 16 5.1s10.7 4.7 10.7 10.5S21.9 26.1 16 26.1zm5.9-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.1 1.4 3.4c.2.2 2.4 3.6 5.8 5 2.9 1.1 3.4.9 4.1.8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
-<span>¿Pedido? Escribinos</span>
-</a>
-
-<script>
-{
-const secs=[
-["Fiambrería","Quesos y fiambres cortados en el momento, al gusto de cada uno."],
-["Panadería","Pan del día, facturas y tortas hechas en casa."],
-["Verdulería","Frutas y verduras elegidas una por una."],
-["Carnicería","Cortes a pedido, con el carnicero que te conoce."],
-["Lácteos","Leches, yogures, quesos y todo lo de la heladera."],
-["Perfumería","Limpieza, higiene y cuidado personal."],
-["Almacén","Secos, bebidas y lo de la despensa de todos los días."]
-];
-document.getElementById('secs').innerHTML=secs.map(([t,d])=>`<div class="sec"><h3>${t}</h3><p>${d}</p></div>`).join('');
-// Hora de Buenos Aires (UTC-3), sin importar desde dónde se mire la página
-const ba=new Date(Date.now()-3*3600*1000),d=ba.getUTCDay(),m=ba.getUTCHours()*60+ba.getUTCMinutes();
-const open=d!==0&&((m>=480&&m<840)||(m>=960&&m<1230));
-document.getElementById('today').textContent=open?'Ahora estamos abiertos. ¡Te esperamos!':'Ahora estamos cerrados.';
-}
-</script>
+  <footer>
+    <strong>El Tropezón</strong>
+    <p>Tu supermercado de barrio.</p>
+  </footer>
 </body>
 </html>
